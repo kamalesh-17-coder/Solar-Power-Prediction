@@ -1,0 +1,16 @@
+Date,Temp Max,Temp Min,Temp,Humidity,Precip,Precip Prob,Wind Gust,Wind Speed,Cloud Cover,UV Index,Sunrise,Sunset,Conditions,Description,Icon,City
+2025-11-03,36.0,25.0,29.8,73.8,1.8,100.0,31.0,22.3,44.6,9,06:07:04,17:50:24,"Rain, Partially cloudy",Partly cloudy throughout the day with storms possible.,rain,Trichy
+2025-11-04,31.1,23.9,27.0,74.6,0.6,90.3,41.8,25.9,99.0,7,06:07:20,17:50:10,"Rain, Overcast",Cloudy skies throughout the day with storms possible.,rain,Trichy
+2025-11-05,32.7,24.1,27.0,75.9,14.0,83.9,38.2,17.6,85.0,9,06:07:36,17:49:56,"Rain, Partially cloudy",Partly cloudy throughout the day with storms possible.,rain,Trichy
+2025-11-06,30.9,22.8,26.0,78.7,18.3,64.5,38.9,22.0,87.6,9,06:07:53,17:49:44,"Rain, Partially cloudy",Partly cloudy throughout the day with storms possible.,rain,Trichy
+2025-11-07,31.4,22.3,26.2,77.0,3.2,38.7,41.4,21.2,39.4,9,06:08:10,17:49:33,Partially cloudy,Partly cloudy throughout the day with storms possible.,partly-cloudy-day,Trichy
+2025-11-08,29.8,22.6,25.7,80.5,16.1,54.8,24.1,13.3,42.6,9,06:08:28,17:49:23,"Rain, Partially cloudy",Clearing in the afternoon with storms possible.,rain,Trichy
+2025-11-09,30.5,23.3,26.1,74.2,3.4,54.8,24.5,13.3,90.5,8,06:08:47,17:49:13,"Rain, Overcast",Cloudy skies throughout the day with early morning rain.,rain,Trichy
+2025-11-10,29.7,21.3,24.9,67.8,0.0,35.5,23.0,11.9,52.6,9,06:09:07,17:49:05,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-11,30.1,21.5,25.4,69.5,0.0,19.4,22.3,12.6,58.9,8,06:09:27,17:48:58,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-12,29.5,21.6,25.1,68.5,0.0,12.9,19.8,13.0,59.6,8,06:09:48,17:48:52,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-13,29.4,21.5,24.7,68.3,0.0,6.5,22.7,17.6,72.7,8,06:10:09,17:48:47,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-14,29.2,21.4,24.5,67.0,0.0,3.2,25.6,17.3,80.6,8,06:10:32,17:48:44,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-15,29.3,20.6,24.1,69.1,0.0,6.5,28.1,17.3,56.1,9,06:10:54,17:48:41,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-16,29.5,20.0,23.9,68.6,0.0,9.7,26.3,13.7,42.5,9,06:11:18,17:48:39,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
+2025-11-17,29.3,19.7,23.6,64.5,0.0,16.1,27.4,15.1,24.6,9,06:11:42,17:48:39,Partially cloudy,Partly cloudy throughout the day.,partly-cloudy-day,Trichy
